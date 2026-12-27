@@ -1,0 +1,9 @@
+{
+  "client_id": "https://josegonzalezc.github.io/ground-control-oauth/elevenlabs.json",
+  "client_name": "Ground Control Android",
+  "redirect_uris": ["http://127.0.0.1:48483/callback"],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "convai_read text_to_speech"
+}
